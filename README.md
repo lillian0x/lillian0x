@@ -5,7 +5,7 @@ infra tinkerer running NixOS + Hyprland
 - Currently deep in NixOS / nix flakes, keeping everything declarative
 - Wiring up Kubernetes clusters with FluxCD for GitOps
 - Daily driver: Linux, Hyprland, Neovim include Japanese Input
-- Writing Nix, TypeScript and Lua, occasionally dropping into C
+- Writing Nix, Gleam and Lua, occasionally dropping into C
 
 <div align="center">
 
@@ -13,12 +13,3 @@ infra tinkerer running NixOS + Hyprland
 <img src="./profile/top-langs.svg" width="38%" />
 
 </div>
-
-## LANGUAGE and RUNTIME
-<img src="https://skillicons.dev/icons?perline=7&i=c,astro,bun,deno,html,css,js,latex,lua,nix,rust,ts,md,bash" />
-
-## INFRA
-<img src="https://skillicons.dev/icons?i=kubernetes,terraform,docker,cloudflare,workers,grafana,postgres,prometheus" />
-
-## TOOL
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,cmake,neovim,vim" />
